@@ -1,6 +1,17 @@
 See [Integrating with Getting Started Part 1](https://github.com/strongloop/loopback-example-intermediate/wiki/Integrating-coffee-shop-app-with-Getting-Started)
 
 #Tutorial outline
+Coffee shop reviews is a website that is used to post reviews on coffee shops,
+like a yelp for coffee shops.
+
+Data will be persisted to two different datasources. Reviewers will be stored in
+in a mysql database (msql datasource), while coffee shops and reviews will be
+stored in a mongodb database (mongodb datasource).
+
+Data consists of 3 different entities:
+- coffee shop
+- review
+- reviewer
 
 ##Clone getting started
 `git clone git@github.com/strongloop/loopback-getting-started`
