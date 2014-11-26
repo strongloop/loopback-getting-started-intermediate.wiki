@@ -13,15 +13,17 @@ Data consists of 3 different entities:
 - review
 - reviewer
 
-##Clone getting started
+---
+
+##clone getting started
 `git clone git@github.com/strongloop/loopback-getting-started`
 
 ---
 
-##Create the mysql data source
+##create the mysql data source
 preconfigured from gs1
 
-##Create the mongo data source
+##create the mongo data source
 `slc loopback:datasource mongoDs`
 npm install --save loopback-connector-mongodb
 
