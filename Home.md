@@ -7,7 +7,7 @@ See [Integrating with Getting Started Part 1](https://github.com/strongloop/loop
 
 ---
 
-###Create the mysql data source
+##Create the mysql data source
 preconfigured from gs1
 
 ##Create the mongo data source
