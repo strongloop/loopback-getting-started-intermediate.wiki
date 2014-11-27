@@ -21,6 +21,24 @@ They are related to each other in many ways.
 - A review belongs to a reviewer
 - A reviewer has many reviews
 
+As far as the end user is concerned, this is a typical review site that allows them to read reviews. Guests are only allowed to read reviews. Any user may register in order to post new reviews. Existing users can view their own reviews. In addition, registered users can edit existing reviews they own (not allowed to modify the originally chosen coffee shop) and they can also delete existing reviews they own. Of course they must be logged in to perform these actions. That said, logged in users can also log out.
+
+Through all these actions, we cover the following topics in addition to GS1 stuff.
+
+Multiple models
+Multiple data sources (MySQL + MongoDB)
+Relations between the models
+Remote hook
+ACL to protect REST endpoints
+User registration
+User authentication
+Angular SDK (CRUD, user registration, user authentication)
+Angular
+Angular UI router
+(missing model hook, but we can probably add that to `loopback-getting-started-3`)
+
+In the end, this app covers enough ground to be considered a full stack SPA.
+
 ---
 
 ```
