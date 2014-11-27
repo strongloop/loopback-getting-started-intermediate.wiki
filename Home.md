@@ -46,7 +46,7 @@ Through all these actions, we cover the following topics in addition to GS1 stuf
 - Angular UI router
 (missing model hook, but we can probably add that to `loopback-getting-started-3`)
 
-In the end, this app covers enough ground to be considered a full stack SPA.
+In the end, this app covers enough ground to be considered a basic full stack SPA.
 
 ---
 
