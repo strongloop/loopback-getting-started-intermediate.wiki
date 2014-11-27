@@ -137,8 +137,10 @@ remote hooks
 
 ---
 
+##client side stuff
+
 ```
-serve up client files
+##serve up client files
 ```
 predefined from gs1
 
@@ -356,4 +358,4 @@ client/views
 
 ---
 
-That's it, if you have any questions, feel free to ask.
+That's it, if you have any questions, feel free to ask. -Simon
