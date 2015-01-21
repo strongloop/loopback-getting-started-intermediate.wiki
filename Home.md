@@ -129,6 +129,14 @@ See `*.json` in `common/models`
 ---
 
 ```
+Sample Models
+```
+
+Add sample models in /server/boot/sample-data.js
+
+---
+
+```
 acl
 ```
 
